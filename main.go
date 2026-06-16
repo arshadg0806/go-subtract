@@ -1,5 +1,11 @@
 package main
 
-func Subtract(a int, b int) int {
-	return a - b
+import (
+	"fmt"
+
+	subtract "github.com/arshadg0806/go-subtract/sub"
+)
+
+func main() {
+	fmt.Println(subtract.Subtract(5, 4))
 }
